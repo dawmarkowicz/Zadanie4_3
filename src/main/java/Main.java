@@ -8,9 +8,11 @@ public class Main {
     Scanner scanner = new Scanner(System.in);
     System.out.println("Podaj imie studenta: ");
     String imie = scanner.nextLine();
+    System.out.println("Podaj nazwisko studenta: ");
+    String nazwisko = scanner.nextLine();
     System.out.println("Podaj wiek studenta: ");
     int wiek = scanner.nextInt();
-    Student student = new Student(imie, wiek);
+    Student student = new Student(imie, nazwisko, wiek);
     service.zapiszStudenta(student);
 
     System.out.println("Lista studentow:");
